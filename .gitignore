@@ -1,0 +1,19 @@
+# Dataset — too large to commit
+*.h5
+*.hdf5
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Generated output
+sca_results/
+
+# IDE
+.vscode/
+.idea/
